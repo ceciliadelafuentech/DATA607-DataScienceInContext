@@ -148,7 +148,7 @@ Cecilia De La Fuente Chavez
 
 <img data-src="figure01.gif" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%"><p><small>Figure: <a href="https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_oct2026/figure01.gif">NOAA Climate Prediction Center, November 2026.</a></small></p>
 <aside class="notes">
-<p>How can a warming patch of ocean in the Pacific affect electricity demand in India? NOAA’s October outlook gives a greater than 79% chance of a strong-to-very-strong El Niño continuing through early 2027. El Niño affects weather patterns far beyond the Pacific. I’ll use a short R analysis to explore the climate data, then connect it to India’s electricity system.</p>
+<p>The National Oceanic and Atmospheric Administration or NOAA’s October outlook gives a greater than 79% chance of a strong-to-very-strong El Niño continuing through early 2027. That’s a high probability, El Niño doesn’t just stay in the Pacific and it affects weather patterns around the world. I want to note that NOAA’s data is a month behind, so around December 10, the November outlook will become available and this analysis can be updated.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -170,10 +170,7 @@ Cecilia De La Fuente Chavez
 <p><strong>Why does it matter?</strong></p>
 <p>El Niño can influence rainfall patterns, including India’s monsoon, with potential effects on hydropower and electricity systems.</p>
 <aside class="notes">
-<p>El Niño is part of a recurring climate pattern called ENSO, El Niño–Southern Oscillation. It involves changes in ocean temperatures and atmospheric conditions across the tropical Pacific.</p>
-<p>One way we measure it is with the Niño 3.4 index, which tracks how much sea surface temperatures differ from normal in a particular region.</p>
-<p>A sustained positive anomaly, together with the associated atmospheric response, signals El Niño conditions. These changes can influence rainfall far away, including India’s monsoon.</p>
-<p>So let’s see what the data tells us.</p>
+<p>El Niño is part of a recurring climate pattern called ENSO, the El Niño–Southern Oscillation. It involves changes in ocean temperatures and atmospheric conditions across the tropical Pacific. One way we measure it is with the Niño 3.4 index, which tracks how much sea surface temperatures differ from normal in a particular region. When that anomaly stays positive, and the atmosphere responds, we call it El Niño. The reason it matters is that those shifts don’t just stay local, they can affect rainfall patterns thousands of miles away, including India’s monsoon.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -198,10 +195,7 @@ Cecilia De La Fuente Chavez
 <p><small>Used <code>ggplot2</code> to create a line chart comparing three historical events with 2026.</small></p>
 <p><small><code>ggplot(event_data, aes(x = month, y = nino34, color = event)) + geom_line()</code></small></p>
 <aside class="notes">
-<p>To explore this, I downloaded NOAA’s public monthly Niño 3.4 data and used R to compare three historical El Niño events with 2026.</p>
-<p>First, I selected the anomaly column I wanted to analyze. The dataset contains several similar columns, and I initially selected the wrong one. Checking the values against the source helped me catch and correct that mistake.</p>
-<p>Next, I aligned each event from July through June so I could compare the same months across different years. Finally, I used ggplot2 to create a line chart, with 2026 highlighted in red.</p>
-<p>This is a simplified exploration using one monthly index. NOAA’s official ENSO monitoring uses additional indicators and more comprehensive methods. With that in mind, let’s look at what the comparison reveals.</p>
+<p>To make the comparison, I pulled NOAA’s public monthly Niño 3.4 data into R. There were three steps. First, I selected the anomaly column I wanted to analyze, ANOM.3. Second, I lined the events from July through June, so each one covers the same months and the curves are comparable. I used three major past events, 1982, 1997, and 2015, along with 2026. Third, I visualized them with ggplot2. This is a simplified exploration using only one monthly index. NOAA’s official monitoring uses additional indicators and more comprehensive methods to understand ENSO patterns. Now, let’s look at what my comparison reveals.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -219,10 +213,7 @@ Cecilia De La Fuente Chavez
 
 <img data-src="elnino_overlay.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%"><p><small>Monthly Niño 3.4 temperature anomalies (°C). 2026 data available through October.</small></p>
 <aside class="notes">
-<p>The red line represents 2026, and the blue lines show the three historical events.</p>
-<p>The peak in the 2026 data so far was 3.25°C in October. For comparison, the peaks in the selected monthly series were 2.21°C in December 1982, 2.11°C in November 1997, and 2.72°C in November 2015.</p>
-<p>So, 2026 has reached a higher monthly anomaly than these three historical events in the data available so far. However, 2026 is still ongoing, and this comparison alone doesn’t establish how the event will ultimately rank in strength.</p>
-<p>This raises a broader question: how might a climate pattern in the Pacific affect weather and electricity systems thousands of miles away, particularly in India?</p>
+<p>The red line is 2026, and the green lines are the three past events. 2026 has already hit a monthly anomaly of 3.25°C, in October. For comparison, the peaks in the other three were not nearly as high by this month, reaching their peaks at 2.21°C in December 1982, 2.11°C in November 1997, and 2.72°C in November 2015. It is important to note that this El Nino is not over yet, so this comparison alone doesn’t establish how it will ultimately rank in strength. Now, let’s look at the next question: How might El Niño affect India’s electricity system?</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -240,10 +231,7 @@ Cecilia De La Fuente Chavez
 
 <img data-src="india_june_power.png" class="quarto-figure quarto-figure-center r-stretch" style="width:100.0%"><p><small>Change in average power, June 2026 vs.&nbsp;June 2025 (GW). Source: <a href="https://www.business-standard.com/industry/news/el-nino-drives-6-3-gw-decline-in-india-s-june-hydropower-generation-s-p-126070700970_1.html">S&amp;P Global, reported by Business Standard, July 2026.</a></small></p>
 <aside class="notes">
-<p>So how might El Niño matter for India’s electricity system?</p>
-<p>El Niño can influence India’s monsoon rainfall. When rainfall is lower, less water may flow into reservoirs, limiting the water available for hydropower generation. <a href="https://indianexpress.com/article/india/india-driest-monsoon-decade-el-nino-rainfall-deficit-10900646/">India’s 2026 monsoon ended about 13% below its long-term average</a>.</p>
-<p>In June, electricity demand increased by 24.3 gigawatts compared with the previous year, while hydropower generation fell by 6.3 gigawatts. Coal generation rose by 20.7 gigawatts, alongside a 9.4-gigawatt increase in solar and wind.</p>
-<p>S&amp;P Global identifies El Niño-related rainfall and reservoir inflows as part of the hydropower outlook. This matters because hydropower can respond quickly to changes in demand, so reduced output can make it harder to balance the grid. The figures illustrate the challenge of maintaining reliable electricity as climate conditions change.</p>
+<p>El Niño can influence India’s monsoon. When rainfall is lower, less water may flow into reservoirs, limiting the water available for hydropower generation. India’s Meteorological Department reports that <a href="https://indianexpress.com/article/india/india-driest-monsoon-decade-el-nino-rainfall-deficit-10900646/">2026’s monsoon rainfall was about 13% below its long-term average.</a>. S&amp;P Global reports that in June, electricity demand rose by 24.3 gigawatts compared with the previous year. Hydropower generation fell by 6.3 gigawatts; coal made up most of the gap, rising by 20.7 gigawatts, and solar and wind added another 9.4. This matters because hydropower can respond quickly to changes in demand, so reduced output can make it harder to balance the grid without relying on fossil fuels.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -265,10 +253,7 @@ Cecilia De La Fuente Chavez
 <p><strong>Inform decisions</strong></p>
 <p>Use evidence to support climate-informed energy planning and grid reliability.</p>
 <aside class="notes">
-<p>This example shows how data science can connect a climate pattern to a real-world challenge.</p>
-<p>Using R, I explored NOAA’s monthly data and compared the current Niño 3.4 anomalies with historical events. I then connected that analysis to published electricity data to examine why rainfall and hydropower matter for India’s power system.</p>
-<p>The analysis doesn’t prove that El Niño caused all the changes we observed. Instead, it shows how data can help us identify patterns, investigate relationships, and ask better questions.</p>
-<p>Ultimately, this kind of analysis can support climate-informed energy planning and help decision-makers prepare for uncertainty.</p>
+<p>We started with a climate pattern in the Pacific, compared it with past events in R, and connected that analysis to India’s power grid. This doesn’t prove El Niño caused every change. But it does show how data can help us identify patterns and relationships. This kind of analysis can support climate-informed energy planning and hopefully help decision-makers prepare for uncertainty, especially when climate events become more frequent and more extreme.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
