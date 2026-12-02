@@ -16,7 +16,7 @@ execute:
 
 ##### NOAA — 79%+ Chance of a strong-to-very-strong El Niño
 
-![](figure1.gif){fig-align="center" width="100%"}
+![](figure01.gif){fig-align="center" width="100%"}
 
 <small>Figure: [NOAA Climate Prediction Center, November 2026.](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_oct2026/figure01.gif)</small>
 
@@ -80,7 +80,7 @@ This is a simplified exploration using one monthly index. NOAA's official ENSO m
 
 ## What the Graph Reveals
 
-![](elnino_overla.png){fig-align="center" width="100%"}
+![](elnino_overlay.png){fig-align="center" width="100%"}
 
 <small>Monthly Niño 3.4 temperature anomalies (°C). 2026 data available through October.</small>
 
