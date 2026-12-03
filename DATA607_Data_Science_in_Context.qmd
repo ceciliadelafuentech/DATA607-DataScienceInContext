@@ -18,10 +18,10 @@ execute:
 
 ![](figure01.gif){fig-align="center" width="100%"}
 
-<small>Figure: [NOAA Climate Prediction Center, November 2026.](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_oct2026/figure01.gif)</small>
+<small>Figure: [NOAA Climate Prediction Center, November 2026.](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/figure01.gif)</small>
 
 ::: notes
-The National Oceanic and Atmospheric Administration or NOAA's October outlook gives a greater than 79% chance of a strong-to-very-strong El Niño continuing through early 2027. That's a high probability, El Niño doesn't just stay in the Pacific and it affects weather patterns around the world. I want to note that NOAA’s data is a month behind, so around December 10, the November outlook will become available and this analysis can be updated.
+The National Oceanic and Atmospheric Administration or NOAA's October outlook gives a greater than 79% chance of a strong-to-very-strong El Niño continuing through early 2027. That's a high probability, El Niño doesn't just stay in the Pacific and it affects weather patterns around the world. I want to note that NOAA’s data is a month behind, when the November outlook becomes available and this analysis can be updated.
 :::
 
 ## One ocean pattern, worldwide effects
@@ -109,3 +109,17 @@ We started with a climate pattern in the Pacific, compared it with past events i
 
 Explore the project and R code on GitHub
 <small>[github.com/ceciliadelafuentech/DATA607-DataScienceInContext](https://github.com/ceciliadelafuentech/DATA607-DataScienceInContext)</small>
+
+## References
+
+NOAA:
+
+<small>https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices</small>
+<small>https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml</small>
+<small>https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_oct2026/figure01.gif</small>
+
+India's Moonson & Power Grid:
+
+<small>https://indianexpress.com/article/india/india-driest-monsoon-decade-el-nino-rainfall-deficit-10900646/</small>
+<small>https://www.business-standard.com/industry/news/el-nino-drives-6-3-gw-decline-in-india-s-june-hydropower-generation-s-p-126070700970_1.html</small>
+
