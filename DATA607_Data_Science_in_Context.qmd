@@ -21,7 +21,7 @@ execute:
 <small>Figure: [NOAA Climate Prediction Center, November 2026.](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/figure01.gif)</small>
 
 ::: notes
-The National Oceanic and Atmospheric Administration or NOAA's October outlook gives a greater than 79% chance of a strong-to-very-strong El Niño continuing through early 2027. That's a high probability, El Niño doesn't just stay in the Pacific and it affects weather patterns around the world. I want to note that NOAA’s data is a month behind, when the November outlook becomes available and this analysis can be updated.
+The National Oceanic and Atmospheric Administration or NOAA's October outlook gives a greater than 79% chance of a strong-to-very-strong El Niño continuing through early 2027. That's a high probability, El Niño doesn't just stay in the Pacific and it affects weather patterns around the world. I want to note that NOAA’s data is a month behind, when the November outlook becomes available this analysis can be updated.
 :::
 
 ## One ocean pattern, worldwide effects
