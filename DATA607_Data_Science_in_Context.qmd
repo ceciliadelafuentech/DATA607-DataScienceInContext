@@ -114,12 +114,17 @@ Explore the project and R code on GitHub
 
 NOAA:
 
-<small>https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices</small>
-<small>https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml</small>
-<small>https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_oct2026/figure01.gif</small>
+<small><https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices></small>
+<small><https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml></small>
+<small><https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_oct2026/figure01.gif></small>
 
 India's Moonson & Power Grid:
 
-<small>https://indianexpress.com/article/india/india-driest-monsoon-decade-el-nino-rainfall-deficit-10900646/</small>
-<small>https://www.business-standard.com/industry/news/el-nino-drives-6-3-gw-decline-in-india-s-june-hydropower-generation-s-p-126070700970_1.html</small>
+<small><https://indianexpress.com/article/india/india-driest-monsoon-decade-el-nino-rainfall-deficit-10900646/></small>
+<small><https://www.business-standard.com/industry/news/el-nino-drives-6-3-gw-decline-in-india-s-june-hydropower-generation-s-p-126070700970_1.html></small>
 
+AI Assistance:
+
+<small>Anthropic. (2026). *Claude (Claude Sonnet 5.5)* \[Large language model\]. <https://claude.ai/></small>
+
+<small>Claude was used as an AI-assisted tool for drafting and troubleshooting R code. Data preparation, analysis, interpretation, verification of sources and figures, and final project decisions were reviewed and completed by the author.</small>
